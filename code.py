@@ -1,8 +1,5 @@
 #!python3
 #coding:utf8
-#Mokrane M'hamed section groupe
-#Cherief Melissa  section 1 groupe 5
-#bentahar Yasmine section1 groupe2
 USE_TABULATE_MODULE = False
 USE_UTF8_ENCODE = True
 EMPTY_CELL = "*"
